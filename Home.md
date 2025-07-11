@@ -1,1 +1,1 @@
-Welcome to the directory-page wiki!
+Wiki&thinsp;主要写更新记录。这个更新通常仅指已有条目的修改或删除，而不是新增条目。
